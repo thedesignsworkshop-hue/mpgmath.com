@@ -16,7 +16,7 @@ Visit the homepage: [https://mpgmath.com/](https://mpgmath.com/)
 ## Guides
 
 - [Best Tyre Inflator](https://mpgmath.com/best-tyre-inflator/)
-- [How Long Does It Take to Charge an Electric Car?](https://mpgmath.com/how-long-does-it-take-to-charge-an-electric-car/)
+- [How Long Does It Take to Charge an Electric Car?](https://mpgmath.com/how-long-to-charge-electric-car/)
 - [Why Does Your MPG Drop in Winter?](https://mpgmath.com/why-does-mpg-drop-in-winter/)
 
 ## Example
